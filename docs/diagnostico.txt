@@ -1,3 +1,3 @@
-Execução 2026-12-02T03:57:18-03:00 · duração total 244s
-Tempo por fonte: cnj 135s, pgfn 1s, receita 1s, tcu 106s
+Execução 2026-12-03T08:37:22-03:00 · duração total 349s
+Tempo por fonte: cnj 194s, pgfn 1s, receita 4s, tcu 150s, tcu_pdf 42s
 fgts: Site da CAIXA não respondeu ao robô: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.j
