@@ -1,3 +1,4 @@
-Execução 2026-12-08T18:26:28-03:00 · duração total 250s
-Tempo por fonte: cnj 135s, pgfn 1s, receita 3s, tcu 110s
+Execução 2026-12-09T21:07:17-03:00 · duração total 238s
+Tempo por fonte: pgfn 1s, receita 2s, tcu 109s
+cnj: Resposta do CNJ não reconhecida: dica Física CPF/CNPJ: Nome da Pessoa: Verificando Informacoes... Cadastro Nacional de Condenações Cíveis por Ato de Improbidade Administrativa e Inelegibilidade
 fgts: Site da CAIXA não respondeu ao robô: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.j
